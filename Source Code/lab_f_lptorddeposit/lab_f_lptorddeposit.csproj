@@ -1,0 +1,122 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3D5D9B3E-F293-41F1-A749-4700C19F8845}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>lab_f_lptorddeposit</RootNamespace>
+    <AssemblyName>lab_f_lptorddeposit</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Abs.QRCode, Version=1.0.6003.19626, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\Abs.QRCode.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.CSObj, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.CSObj.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.CSUI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.CSUI.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.Images, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.Images.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.LoginNmSpace, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.LoginNmSpace.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.Srv, Version=1.0.3.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.Srv.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.SrvCliLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.SrvCliLib.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.SrvCliNmSpace, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.SrvCliNmSpace.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.SrvLogin, Version=1.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.SrvLogin.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.Translate, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.Translate.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.Utils, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dlls.Client\AbsTools.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="DataWindow, Version=2.0.6565.0, Culture=neutral, PublicKeyToken=cc0f66dd9541b3da, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\Sybase\DataWindow .NET 2.0\DataWindow.dll</HintPath>
+    </Reference>
+    <Reference Include="DataWindowInterop, Version=2.0.6565.0, Culture=neutral, PublicKeyToken=cc0f66dd9541b3da, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\Sybase\DataWindow .NET 2.0\DataWindowInterop.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FRM_CLOSEDEPOSIT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_CLOSEDEPOSIT.Designer.cs">
+      <DependentUpon>FRM_CLOSEDEPOSIT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="lab_f_lptorddeposit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="lab_f_lptorddeposit.Designer.cs">
+      <DependentUpon>lab_f_lptorddeposit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="FRM_CLOSEDEPOSIT.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FRM_CLOSEDEPOSIT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="lab_f_lptorddeposit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>lab_f_lptorddeposit.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

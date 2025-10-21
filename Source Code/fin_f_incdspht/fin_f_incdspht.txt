@@ -1,0 +1,7 @@
+Project  	     	: fin_i_frecsend
+Modify  By     		:  kkpl
+Exe					:  fin_i_frecsend.dll
+ClassName			: fin_i_frecsend.frecrcv
+Pbl   --			17.FIN\frecesend\fin_i_frecesend.pbl;
+-----------------------------------------------------
+	บันทึกข้อมูลจุดเก็บเงิน

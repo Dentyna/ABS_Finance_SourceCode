@@ -1,0 +1,164 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0CBE2679-7454-4BBB-B935-D7B73816644E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>fin_i_incdeposit</RootNamespace>
+    <AssemblyName>fin_i_incdeposit</AssemblyName>
+    <StartupObject>
+    </StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AbsTools.CSObj, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DLLs.Client\AbsTools.CSObj.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.Images, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DLLs.Client\AbsTools.Images.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.Srv, Version=1.0.3.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DLLs.Client\AbsTools.Srv.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.SrvCliLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DLLs.Client\AbsTools.SrvCliLib.dll</HintPath>
+    </Reference>
+    <Reference Include="AbsTools.SrvCliNmSpace, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0ca03adf230c4b04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\DLLs.Client\AbsTools.SrvCliNmSpace.dll</HintPath>
+    </Reference>
+    <Reference Include="DataWindow, Version=2.0.6565.0, Culture=neutral, PublicKeyToken=cc0f66dd9541b3da, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\Sybase\DataWindow .NET 2.0\DataWindow.dll</HintPath>
+    </Reference>
+    <Reference Include="DataWindowInterop, Version=2.0.6565.0, Culture=neutral, PublicKeyToken=cc0f66dd9541b3da, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\Sybase\DataWindow .NET 2.0\DataWindowInterop.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="popup_dctorderdeposit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popup_dctorderdeposit.Designer.cs">
+      <DependentUpon>popup_dctorderdeposit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup_depopd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popup_depopd.Designer.cs">
+      <DependentUpon>popup_depopd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup_ward.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popup_ward.Designer.cs">
+      <DependentUpon>popup_ward.cs</DependentUpon>
+    </Compile>
+    <Compile Include="incdeposit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="incdeposit.Designer.cs">
+      <DependentUpon>incdeposit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup_hostid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popup_hostid.Designer.cs">
+      <DependentUpon>popup_hostid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup_ordertype.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popup_ordertype.Designer.cs">
+      <DependentUpon>popup_ordertype.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="popup_dctorderdeposit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>popup_dctorderdeposit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup_depopd.resx">
+      <DependentUpon>popup_depopd.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup_ward.resx">
+      <DependentUpon>popup_ward.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="incdeposit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>incdeposit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup_hostid.resx">
+      <DependentUpon>popup_hostid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup_ordertype.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>popup_ordertype.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Source.Standards\AbsTools.CSUI\AbsTools.CSUI.02\AbsTools.CSUI.csproj">
+      <Project>{3BE6894B-BED2-43A9-B85C-F6A8AF984D8E}</Project>
+      <Name>AbsTools.CSUI</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

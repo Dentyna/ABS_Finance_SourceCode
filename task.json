@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build All (msbuild)",
+      "type": "shell",
+      "command": "\"${input:msbuildPath}\"",
+      "args": [
+        "\"${workspaceFolder}\\TestHost\\TestHost.csproj\"",
+        "\"${workspaceFolder}\\Source Code\\fin_f_incdspht\\fin_f_incdspht.csproj\"",
+        "/p:Configuration=Debug",
+        "/t:Build"
+      ],
+      "problemMatcher": "$msCompile",
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "msbuildPath",
+      "type": "promptString",
+      "description": "Full path to MSBuild.exe (e.g. C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\Bin\\MSBuild.exe)"
+    }
+  ]
+}

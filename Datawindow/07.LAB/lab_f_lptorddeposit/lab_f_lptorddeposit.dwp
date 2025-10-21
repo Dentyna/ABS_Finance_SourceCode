@@ -1,0 +1,5 @@
+Save Format v3.0(19990112)
+appname "Default";
+applib "lab_f_lptorddeposit.pbl";
+LibList "lab_f_lptorddeposit.pbl";
+type "DataWindow Designer";

@@ -1,0 +1,19 @@
+// ...existing code...
+using System.Windows.Forms;
+using fin_f_incdspht; // namespace from your library
+
+namespace TestHost
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+
+            // try to instantiate the control from your library
+            var ctrl = new incdspht();
+            ctrl.Dock = DockStyle.Fill;
+            this.Controls.Add(ctrl);
+        }
+    }
+}
